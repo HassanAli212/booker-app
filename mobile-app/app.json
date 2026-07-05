@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Booker",
+    "slug": "booker-field-sales",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#14181F"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.booker.fieldsales"
+    },
+    "android": {
+      "package": "com.booker.fieldsales",
+      "adaptiveIcon": {
+        "backgroundColor": "#14181F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
